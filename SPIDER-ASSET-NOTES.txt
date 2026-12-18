@@ -1,0 +1,4 @@
+Friendly Neighborhood Spider-Man by Eskze
+https://sketchfab.com/3d-models/friendly-neighborhood-spider-man-9a0393916dc54a4183543eef3ef08f83
+Uploader license: Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+Changes: fitted, skinned and weighted the unrigged FBX to the existing Swingverse skeleton; reduced the geometry and baked colors from the supplied tiled suit maps. The same fitting is used in gameplay, the rooftop opening, the other scenes that show Spider-Man in costume, and the studio portraits. Civilian Peter uses the original unmasked character so the costume is not introduced in scenes set without it. The model recreates a third-party character and costume; the uploader's license does not by itself clear the underlying rights.

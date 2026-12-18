@@ -1,0 +1,7 @@
+Personal-project preview only. Keep this model out of any hackathon or public build unless the underlying rights have been separately cleared.
+
+Hulk (The Avengers 2012) by Mr. P (mrpgremlin)
+https://sketchfab.com/3d-models/hulk-the-avengers-2012-531e444b60ce40849d75df0d23c6fd87
+Uploader license: Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+Changes: reduced and recolored from the original maps for gameplay, authored a skinned idle, and retargeted the existing transformation-scene performance to the supplied armature. This only changes the existing Chapter 5 shockwave actor, transformation film, and studio portrait. It does not add an encounter or alter combat, collision, or objectives.
+The uploader identifies outside rights in the Google Playground AR base and Avengers game hair and jeans. The uploader's CC BY license does not itself clear those underlying rights.
